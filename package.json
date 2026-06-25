@@ -1,0 +1,15 @@
+{
+  "name": "lambda-edge-sharp",
+  "version": "1.1.0",
+  "description": "Lambda@Edge image transform with sharp (Node.js 24)",
+  "type": "module",
+  "main": "index.mjs",
+  "dependencies": {
+    "sharp": "0.34.5",
+    "@img/sharp-linux-x64": "0.34.5",
+    "@img/sharp-libvips-linux-x64": "1.2.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
